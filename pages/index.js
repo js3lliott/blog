@@ -157,7 +157,7 @@ export default function Home({ posts }) {
                     </Link>
                   </h3>
                   <div className="mb-3 flex flex-wrap">
-                    {tags.map((tag) => (
+                    {(tags || []).map((tag) => (
                       <Tag key={tag} text={tag} />
                     ))}
                   </div>
