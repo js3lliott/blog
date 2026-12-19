@@ -15,7 +15,7 @@ const projectsData = [
     imgSrc: '',
     href: '',
     github: 'https://github.com/js3lliott/instacart-basket-analysis',
-    tech1: 'Apach Spark',
+    tech1: 'Apache Spark',
     tech2: 'Scala',
     tech3: 'Databricks',
   },
